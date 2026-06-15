@@ -1,4 +1,4 @@
-# Hi! , I'm Vanshika Gupta
+# Vanshika Gupta :)
 
 Engineering student passionate about AI, Robotics, Blockchain and Intelligent Engineering Solutions.
 
